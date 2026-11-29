@@ -1,0 +1,8 @@
+                    Method  CV Macro F1  Test Macro F1  Test gain (%)
+                  Baseline       0.6384         0.6896         0.0000
+             Word trigrams       0.6363         0.6896        -0.0017
+        Balanced LinearSVC       0.7163         0.7211         4.5674
+       Character LinearSVC       0.7108         0.7381         7.0261
+Word + character LinearSVC       0.7278         0.7273         5.4687
+
+Выбран по CV: Word + character LinearSVC. Train 3868, test 968.

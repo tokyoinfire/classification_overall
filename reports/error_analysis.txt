@@ -1,0 +1,47 @@
+              precision    recall  f1-score   support
+
+    negative       0.68      0.64      0.66       121
+     neutral       0.81      0.85      0.83       575
+    positive       0.72      0.66      0.69       272
+
+    accuracy                           0.77       968
+   macro avg       0.74      0.72      0.73       968
+weighted avg       0.77      0.77      0.77       968
+
+Ошибок 220 из 968.
+
+negative → neutral (31)
+Nokia s U.S. shares were 3.3 percent lower at $ 12.73 by 1750 GMT .
+Finnish construction company YIT is reducing the number of start-ups of market-financed residential units in 2007 to about 2,300 from the previously announced 2,700 .
+According to Swedish authorities , traces of the very toxic osmium tetroxide have been found on the coast of Per+Æmeri , the Northernmost part of the Gulf of Bothnia .
+The SeaWind that was en route from the Finnish port of Turku to Stockholm got stuck in ice already around 4 p.m. on Wednesday and the Regal Star 's journey from the Swedish port of Kapellskar to Paldiski in northwestern Estonia was cut short at 2 a.m. on Thursday .
+
+negative → positive (12)
+Seven-month sales of Ragutis , which is controlled by the Finnish brewery Olvi , declined by 11.2 percent , to 15.41 million liters , and the company held 9.89 percent of the market .
+Furthermore , sales of new passenger cars and light commercial vehicles in the country declined by 5.4 % year-on-year last month .
+At this growth rate , paying off the national debt will be extremely painful .
+Expense ratio was 102.6 % compared to 92.9 % in the corresponding period in 2005 .
+
+neutral → negative (26)
+Sales fell abroad but increased in Finland .
+The result before taxes was a loss of 25.0 million euros .
+Jukka Hienonen , the current Finnair CEO , will step down at the end of January 2010 .
+In this way , the industry 's starting point has been the consumers ' needs .
+
+neutral → positive (59)
+Finnish food company Raisio Oyj HEL : RAIVV said on Friday it has wrapped up the divestment of its margarine operations to US sector player Bunge Ltd NYSE : BG for EUR80m USD119 .2 m .
+LIGHTS OUT Before curfew , curl up with the latest bestseller and treat your eyes to the perfect reading light from Luceplan .
+The StoneGate product family was designed to provide the full benefits of a unified management system including shared logging , reporting and auditing .
+I thank Jarmo Ukonaho warmly for his contribution and wish him all the best in the future challenges . ''
+
+positive → negative (11)
+For Q2 2010 , consolidated earnings before tax totaled EUR4 .5 m , compared to EUR3 .9 m , and net profit was EUR3 .2 m , compared to EUR2 .9 m in the previous year .
+The company said it observed a current stabilisation in prices and there is potential for higher prices for deliveries in the first quarter of 2011 .
+The company reports a loss for the period of EUR 0.4 mn compared to a loss of EUR 1.9 mn in the corresponding period in 2005 .
+The executive group will participate in the adjustments with a fixed-term 5 % salary cut .
+
+positive → neutral (81)
+It projected revenue of $ 2.2 billion to $ 2.3 billion , slightly higher than analyst estimates of $ 2.19 billion .
+This new representation extends Comptel 's global presence to a total of 18 countries , serving over 250 customers in over 80 countries worldwide .
+In the Asia-Pacific region , Visa Wave is available in Malaysia , Taiwan and South Korea and will be expanded to Japan and Southeast Asia this year , Jung added .
+- I am pleased that Bjorn Wahlroos has accepted the nomination .
